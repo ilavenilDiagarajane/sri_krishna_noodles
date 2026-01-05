@@ -1,0 +1,357 @@
+<!--  -->
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sri Krishna Noodles</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bubbleboddy Neue Font -->
+  <link href="https://fonts.cdnfonts.com/css/bubbleboddy-neue-trial" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background:#60B536;">
+  <div class="container">
+
+    <!-- Logo + Brand -->
+    <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+      <!-- <img src="./images/logo.png" alt="Sri Krishna Noodles Logo" class="navbar-logo"> -->
+      <span class="brand-text">Sri Krishna Noodles</span>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-4 fs-5">
+        <li class="nav-item"><a class="nav-link nav-btn" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-btn" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-btn" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link nav-btn" href="#why-us">Why Us</a></li>
+        <li class="nav-item"><a class="nav-link nav-btn" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+ <!-- Home Section -->
+<section id="home" class="container position-relative">
+  <div class="row align-items-center flex-column-reverse flex-lg-row">
+    <!-- Text + Veg Icons -->
+    <div class="col-lg-6 text-center position-relative mb-4 mb-lg-0">
+      <h1 class="display-6 text-success-dark fw-normal ">Premium White Noodles</h1>
+      <p class="mt-3 text-success-dark fs-5 fw-light">
+        Pure taste, authentic quality, and the perfect blend of spices – that's the Sri Krishna promise!
+      </p>
+      <button class="btn cta-btn mt-3" onclick="scrollToProducts()">Explore Products</button>
+
+      <!-- Veg Circle -->
+      <div class="veg-background">
+        <span class="veg-icon"><img src="./images/icon/noodles.png"></span>
+        <span class="veg-icon"><img src="./images/icon/carrot.png"></span>
+        <span class="veg-icon"><img src="./images/icon/egg.png"></span>
+        <span class="veg-icon"><img src="./images/icon/oil.png"></span>
+        <span class="veg-icon"><img src="./images/icon/capsicum.png"></span>
+        <span class="veg-icon"><img src="./images/icon/chili.png"></span>
+        <span class="veg-icon"><img src="./images/icon/cabbage.png"></span>
+        <span class="veg-icon"><img src="./images/icon/mushrooms.png"></span>
+        <span class="veg-icon"><img src="./images/icon/garlic.png"></span>
+        <span class="veg-icon"><img src="./images/icon/pepper.png"></span>
+        <span class="veg-icon"><img src="./images/icon/coriander.png"></span>
+        <span class="veg-icon"><img src="./images/icon/onion.png"></span>
+      </div>
+    </div>
+
+    <!-- Krishna Image -->
+    <div class="col-lg-6 text-center">
+      <img src="./images/krishna.png" class="img-fluid rounded-4 krishna-img" alt="Noodles">
+    </div>
+  </div>
+</section>
+
+
+  
+<section id="about" class="py-5">
+  <!-- Heading stays above background -->
+  <h2 class="fw-bold text-success-dark mb-4 text-center fs-1">About Us</h2>
+
+  <!-- Colored Content Block -->
+  <div class="about-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Image Column -->
+        <div class="col-lg-6 text-center mb-4 mb-lg-0">
+          <img src="./images/noodles.png" class="img-fluid rounded-4 about-img" alt="Sri Krishna Noodles">
+        </div>
+        <!-- Text Column -->
+        <div class="col-lg-6">
+          <p class="fs-5 mb-4">
+            Welcome to <strong class="text-success-strong">Sri Krishna Noodles</strong>, where tradition meets taste! We specialize in crafting premium quality white noodles that bring authentic flavor to every meal.
+          </p>
+          <p class="fs-5 mb-4">
+            Our journey began with a simple mission: to provide families with <strong class="text-success-strong">pure, high-quality noodles</strong> and perfectly blended masala that transforms every dish into a culinary masterpiece.
+          </p>
+          <p class="fs-5 mb-4">
+            With years of expertise and commitment to excellence, <strong class="text-success-strong">Sri Krishna Noodles</strong> has become a trusted name in households across the region. We use only the finest ingredients and maintain strict quality standards to ensure every packet delivers consistent taste and texture.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+     <!-- Products Section --> 
+      <section id="products" class="container py-5">
+         <h2 class="fw-bold text-success-dark mb-5 text-center fs-1">Our Products</h2>
+         <!-- White Noodles --> 
+         <div class="row align-items-center product-box mb-5">
+            <div class="col-lg-5 text-center"> <img src="./images/whitenoodles.png" class="img-fluid product-img-lg1" alt="White Noodles"> </div>
+            <div class="col-lg-7">
+               <h3 class="fw-bold mb-3 text-success-strong">White Noodles</h3>
+               <p class="fs-5 fw-light text-success-dark"> Our signature white noodles are made from premium flour, offering a smooth texture and perfect bite. Ideal for stir-fries and soups. Quick to cook and delicious to taste. </p>
+               <div class="product-tags"> <span>Premium Quality</span> <span>Quick Cook</span> <span>Smooth Texture</span> <span>Versatile</span> </div>
+            </div>
+         </div>
+         <!-- Noodles Masala --> 
+         <div class="row align-items-center product-box reverse">
+            <div class="col-lg-5 text-center"> <img src="./images/masala.png" class="img-fluid product-img-lg" alt="Noodles Masala"> </div>
+            <div class="col-lg-7">
+               <h3 class="fw-bold mb-3 text-success-strong">Noodles Masala</h3>
+               <p class="fs-5 fw-light text-success-dark "> Our specially crafted noodles masala blends aromatic spices and seasonings to deliver authentic taste. A signature mix loved by everyone. </p>
+               <div class="product-tags"> <span>Perfect Blend</span> <span>Authentic Taste</span> <span>Aromatic Spices</span> <span>Easy to Use</span> </div>
+            </div>
+         </div>
+      </section>
+      <!-- Why Us Section --> 
+      <section id="why-us" class="container py-5">
+         <h2 class="fw-bold text-success-dark mb-5 text-center fs-1">Why Choose Sri Krishna Noodles?</h2>
+         <div class="row g-4 justify-content-center">
+            <!-- Card 1: Premium Ingredients --> 
+            <div class="col-lg-3 col-md-6">
+               <div class="why-card h-100 text-center p-4">
+                  <!-- Icon --> 
+                  <div class="why-icon mb-3"> <i class="fa-solid fa-seedling fa-2x text-success-dark"></i> </div>
+                  <h5 class="fw-bold text-success-dark mb-3">Premium Ingredients</h5>
+                  <p class="fs-6 fw-light">We use only the finest quality flour and authentic spices sourced from trusted suppliers.</p>
+               </div>
+            </div>
+            <!-- Card 2: Quality Assurance --> 
+            <div class="col-lg-3 col-md-6">
+               <div class="why-card h-100 text-center p-4">
+                  <div class="why-icon mb-3"> <i class="fa-solid fa-check-circle fa-2x text-success-dark"></i> </div>
+                  <h5 class="fw-bold text-success-dark mb-3">Quality Assurance</h5>
+                  <p class="fs-6 fw-light">Every batch undergoes rigorous quality checks to ensure consistent taste and freshness.</p>
+               </div>
+            </div>
+            <!-- Card 3: Quick & Easy --> 
+            <div class="col-lg-3 col-md-6">
+               <div class="why-card h-100 text-center p-4">
+                  <div class="why-icon mb-3"> <i class="fa-solid fa-clock fa-2x text-success-dark"></i> </div>
+                  <h5 class="fw-bold text-success-dark mb-3">Quick & Easy</h5>
+                  <p class="fs-6 fw-light">Ready in minutes! Perfect for busy lifestyles without compromising on taste.</p>
+               </div>
+            </div>
+            <!-- Card 4: Trusted Brand --> 
+            <div class="col-lg-3 col-md-6">
+               <div class="why-card h-100 text-center p-4">
+                  <div class="why-icon mb-3"> <i class="fa-solid fa-shield-halved fa-2x text-success-dark"></i> </div>
+                  <h5 class="fw-bold text-success-dark mb-3">Trusted Brand</h5>
+                  <p class="fs-6 fw-light">Years of expertise and thousands of satisfied customers make us a household name.</p>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Testimonials Section --> 
+      <section id="testimonials" class="container py-5">
+         <h2 class="fw-bold text-success-dark text-center mb-5 fs-1">What Our Customers Say</h2>
+         <div class="row g-4 justify-content-center">
+            <!-- Testimonial 1 --> 
+            <div class="col-lg-4 col-md-6">
+               <div class="testimonial-card p-4 position-relative">
+                  <!-- Quote Icon --> 
+                  <div class="quote-icon">“</div>
+                  <!-- Stars --> 
+                  <div class="testimonial-stars mb-3"> ★★★★☆ </div>
+                  <!-- Quote Text --> 
+                  <p class="testimonial-text fst-italic mb-4"> Best noodles I've ever had! The texture is perfect and the masala adds amazing flavor. My family loves it and we order it regularly now. </p>
+                  <!-- Customer Info --> 
+                  <div class="d-flex align-items-center mt-3">
+                     <div class="customer-initial me-3">P</div>
+                     <div class="customer-info">
+                        <h5 class="mb-0 fw-bold">Priya Sharma</h5>
+                        <small class="text-muted">Mumbai, Maharashtra</small> 
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Testimonial 2 --> 
+            <div class="col-lg-4 col-md-6">
+               <div class="testimonial-card p-4 position-relative">
+                  <div class="quote-icon">“</div>
+                  <div class="testimonial-stars mb-3">★★★★★</div>
+                  <p class="testimonial-text fst-italic mb-4"> Sri Krishna Noodles are my go-to choice for quick meals. The quality is consistent and the taste is authentic. Highly recommended! </p>
+                  <div class="d-flex align-items-center mt-3">
+                     <div class="customer-initial me-3">R</div>
+                     <div class="customer-info">
+                        <h5 class="mb-0 fw-bold">Rajesh Kumar</h5>
+                        <small class="text-muted">Delhi</small> 
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Testimonial 3 --> 
+            <div class="col-lg-4 col-md-6">
+               <div class="testimonial-card p-4 position-relative">
+                  <div class="quote-icon">“</div>
+                  <div class="testimonial-stars mb-3">★★★★★</div>
+                  <p class="testimonial-text fst-italic mb-4"> The noodles cook perfectly every time and the masala packet has just the right blend of spices. My kids absolutely love it! </p>
+                  <div class="d-flex align-items-center mt-3">
+                     <div class="customer-initial me-3">S</div>
+                     <div class="customer-info">
+                        <h5 class="mb-0 fw-bold">Sneha</h5>
+                        <small class="text-muted">Chennai</small> 
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Contact Section --> 
+      <section id="contact" class="container py-5">
+         <h2 class="fw-bold text-success-dark text-center mb-2 fs-1">Get In Touch</h2>
+         <p class="fs-5 text-center text-muted mb-5" "> Have questions? We'd love to hear from you! </p>
+         <div class="row text-center g-4">
+            <!-- Location --> 
+            <div class="col-lg-3 col-md-6">
+               <i class="fa-solid fa-location-dot contact-icon location"></i> 
+               <h6 class="mt-2">Location</h6>
+               <p>Mumbai, Maharashtra, India</p>
+            </div>
+            <!-- Email --> 
+            <div class="col-lg-3 col-md-6">
+               <i class="fa-solid fa-envelope contact-icon email"></i> 
+               <h6 class="mt-2">Email</h6>
+               <p>info@sriKrishnanoodles.com</p>
+            </div>
+            <!-- WhatsApp --> 
+            <div class="col-lg-3 col-md-6">
+               <i class="fa-brands fa-whatsapp contact-icon whatsapp"></i> 
+               <h6 class="mt-2">WhatsApp</h6>
+               <p>+91 98765 43210</p>
+            </div>
+            <!-- Phone --> 
+            <div class="col-lg-3 col-md-6">
+               <i class="fa-solid fa-phone contact-icon phone"></i> 
+               <h6 class="mt-2">Phone</h6>
+               <p>+91 98765 43210</p>
+            </div>
+         </div>
+      </section>
+      <!-- Footer --> 
+      
+<footer class="site-footer mt-5">
+  <div class="container">
+    <div class="row gy-4 align-items-start">
+
+      <!-- Brand -->
+      <div class="col-lg-4">
+        <h4 class="footer-brand">Sri Krishna Noodles</h4>
+        <p class="footer-text">
+          Premium quality noodles crafted with tradition, taste, and trust.
+          Bringing authentic flavor to every meal.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-4">
+        <h5 class="footer-title">Get In Touch</h5>
+
+        <p class="footer-contact"><i class="fa-solid fa-location-dot  " style="color: #60B536;"></i> 123 Food Street, Mumbai, Maharashtra, India</p>
+        <p class="footer-contact"><i class="fa-solid fa-envelope " style="color: #60B536;"></i>info@srikrishnanoodles.com</p>
+        <p class="footer-contact"><i class="fa-brands fa-whatsapp " style="color: #60B536;"></i>+91 98765 43210</p>
+        <p class="footer-contact"><i class="fa-solid fa-phone  " style="color: #60B536;"></i>+91 98765 43210</p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom text-center mt-4">
+      <p>© 2026 Sri Krishna Noodles. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Smooth Scrolling -->
+  <script>
+    document.querySelectorAll('a.nav-link').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        const offset = 70; // navbar height
+        const bodyRect = document.body.getBoundingClientRect().top;
+        const elementRect = target.getBoundingClientRect().top;
+        const elementPosition = elementRect - bodyRect;
+        const offsetPosition = elementPosition - offset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth"
+        });
+      });
+    });
+    function scrollToProducts() {
+    const target = document.querySelector('#products');
+    const offset = 70; // navbar height
+    const bodyRect = document.body.getBoundingClientRect().top;
+    const elementRect = target.getBoundingClientRect().top;
+    const elementPosition = elementRect - bodyRect;
+    const offsetPosition = elementPosition - offset;
+
+    window.scrollTo({
+      top: offsetPosition,
+      behavior: "smooth"
+    });
+  }
+  const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+  const navCollapse = document.querySelector('.navbar-collapse');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (navCollapse.classList.contains('show')) {
+        new bootstrap.Collapse(navCollapse).hide();
+      }
+    });
+  });
+  </script>
+</body>
+</html>

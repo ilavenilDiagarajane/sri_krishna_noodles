@@ -1,0 +1,560 @@
+* {
+  font-family: 'Bubbleboddy Neue Trial', sans-serif;
+   
+}
+.navbar-logo {
+  height: 42px;
+  width: auto;
+}
+
+/* Brand Text */
+.brand-text {
+  font-size: 1.6rem;
+  color: #fff;
+  font-family: 'Bubbleboddy Neue Trial', cursive;
+}
+
+/* Nav link button hover */
+.nav-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #ffffff;
+  color: #60B536 !important;
+}
+.navbar-brand:hover{
+   color: #fffff2 !important;
+   
+}
+/* Navbar link button effect */
+.navbar-nav .nav-link {
+  position: relative;
+  padding: 0.5rem 1rem;
+  border-radius:10px;
+  transition: all 0.3s ease;
+  color: #fff; /* navbar link color */
+  border: none;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  background-color: #fff;   /* button background on hover */
+  color: #3F470C !important; /* text color on hover */
+  transform: translateY(-2px); /* slight lift effect */
+  box-shadow: 0 4px 8px rgba(252, 250, 250, 0.2); /* subtle shadow */
+  border: none;
+
+}
+
+.text-success-dark {
+  color: #3F470C;
+}
+.text-success-strong {
+  color: #60B536;
+  font-weight: bold; /* keeps it bold like <strong> */
+}
+/* Krishna image size */
+.krishna-img {
+  max-width: 500px;   /* adjust width as needed */
+  width: 100%;        /* ensures responsiveness */
+  height: auto;       /* keeps aspect ratio */
+}
+
+/* CTA Button */
+.cta-btn {
+  background: #3F470C;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.cta-btn:hover {
+  background:#60B536;;
+  color: #fff;
+}
+
+/* Veg Circular Icons */
+.veg-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+    animation: popUp 0.6s forwards;
+}
+
+.veg-icon {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Circle layout */
+.veg-icon img {
+  width: 60px;
+}
+
+/* Automatic circular placement */
+.veg-icon:nth-child(1)  { transform: rotate(0deg) translate(250px) rotate(-0deg); }
+.veg-icon:nth-child(2)  { transform: rotate(30deg) translate(230px) rotate(-30deg); }
+.veg-icon:nth-child(3)  { transform: rotate(60deg) translate(200px) rotate(-60deg); }
+.veg-icon:nth-child(4)  { transform: rotate(90deg) translate(200px) rotate(-90deg); }
+.veg-icon:nth-child(5)  { transform: rotate(120deg) translate(200px) rotate(-120deg); }
+.veg-icon:nth-child(6)  { transform: rotate(150deg) translate(230px) rotate(-150deg); }
+.veg-icon:nth-child(7)  { transform: rotate(180deg) translate(250px) rotate(-180deg); }
+.veg-icon:nth-child(8)  { transform: rotate(210deg) translate(320px) rotate(-210deg); }
+.veg-icon:nth-child(9)  { transform: rotate(240deg) translate(270px) rotate(-240deg); }
+.veg-icon:nth-child(10) { transform: rotate(270deg) translate(270px) rotate(-270deg); }
+.veg-icon:nth-child(11) { transform: rotate(300deg) translate(270px) rotate(-300deg); }
+.veg-icon:nth-child(12) { transform: rotate(330deg) translate(320px) rotate(-330deg); }
+
+/* Pop-up animation */
+@keyframes popUp {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/* About Section Background */
+.about-section {
+  background-color: #f2e4be;
+ 
+ 
+}
+
+/* Product Container */
+.product-box {
+  background: #f6fbf3;
+  border-radius: 30px;
+  padding: 40px;
+}
+
+/* Reverse layout spacing
+.product-box.reverse {
+  background: #ffffff;
+} */
+
+/* Large Product Image */
+/* .product-img-lg {
+  max-width: 350px;
+} */
+.product-img-lg1 {
+  max-width: 250px;
+}
+
+/* Tags */
+.product-tags {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.product-tags span {
+  background: #60B536;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 3Fwh00;
+}
+
+.fa-2x {
+    font-size: 4em;
+}
+/* Why Us Card Styling */
+.why-card {
+  background-color: #fff;           /* White background */
+  border: 3px solid #60B536;        /* Green border */
+  border-radius: 15px;              /* Rounded corners */
+  min-height: 280px;                /* Adjust height for icon + text */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.why-icon i {
+  color: #60B536;   
+              /* Icon color */
+}
+
+.why-card h5 {
+  font-size: 1.2rem;
+}
+
+.why-card p {
+  font-size: 0.95rem;
+  color: #848484;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background-color: #f0fdf4; /* light green background */
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Quote Icon */
+.quote-icon {
+  font-size: 3rem;
+  color: #60B536;
+  position: absolute;
+  top: -15px;
+  left: 15px;
+  font-weight: bold;
+}
+
+/* Stars */
+.testimonial-stars {
+  color: #60B536;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #545252;
+}
+
+/* Customer Initial Circle */
+.customer-initial {
+  width: 50px;
+  height: 50px;
+  background-color: #60B536;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Customer Info */
+.customer-info h5 {
+  font-size: 1rem;
+}
+.customer-info small {
+  font-size: 0.8rem;
+  color: #555;
+}
+/* Contact Boxes */
+.contact-box {
+  background: #f6fbf3;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* Icons */
+.contact-icon {
+  width: 55px;
+  height: 55px;
+  color: #fff;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+/* Base Icon Style */
+.contact-icon {
+  font-size: 2.3rem;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+/* Real-world icon colors */
+.contact-icon.location {
+  color: #d93025; /* Google Maps red */
+}
+
+.contact-icon.email {
+
+  color: #f57c00;
+}
+
+.contact-icon.whatsapp {
+  color: #25D366; /* WhatsApp green */
+  
+}
+
+.contact-icon.phone {
+  color: #0b5ed7; /* Phone blue */
+  
+}
+
+/* Hover Animation */
+#contact .col-lg-3:hover .contact-icon {
+  transform: translateY(-6px) scale(1.05);
+}
+
+/* Headings */
+#contact h6 {
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Text */
+#contact p {
+  font-size: 0.95rem;
+  color: #555;
+   font-family: 'Poppins', sans-serif;
+}
+/* Footer */
+.site-footer {
+  
+  padding: 50px 0 20px;
+  border-top: 3px solid #60B536;
+  background-color: #f6fbf3;
+}
+
+.footer-brand {
+  font-weight: 700;
+  color: #3F470C;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  color: #555;
+  max-width: 300px;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #3F470C;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+  color: #60B536;
+}
+
+/* Contact */
+.footer-contact {
+  font-size: 0.95rem;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Icon colors (real & natural) */
+.contact-icon.location {
+  color: #d93025; /* Red */
+}
+
+.contact-icon.email {
+  color: #f57c00; /* Orange */
+}
+
+.contact-icon.phone {
+  color: #198754; /* Green */
+}
+
+.contact-icon.whatsapp {
+  color: #25D366; /* WhatsApp */
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+  font-size: 0.85rem;
+  color: #666;
+   
+}
+.footer-bottom p{
+  font-family: 'Poppins', sans-serif;
+}
+
+/* General section spacing */
+section {
+  padding-top: 100px;   /* space above section */
+  padding-bottom: 80px; /* space below section */
+}
+
+/* Adjust for fixed navbar offset */
+:target::before {
+  content: "";
+  display: block;
+  height: 70px; /* height of your navbar */
+  margin-top: -70px; /* negative margin equal to navbar height */
+  visibility: hidden;
+}
+
+/* Optional: Extra space for smaller screens */
+@media (max-width: 768px) {
+  section {
+    padding-top: 80px;
+    padding-bottom: 60px;
+  }
+
+  :target::before {
+    height: 60px;
+    margin-top: -60px;
+  }
+}
+/* Fix fixed navbar overlapping sections */
+/* Fix for fixed navbar overlapping sections */
+:target::before {
+  content: "";
+  display: block;
+  height: 70px;       /* navbar height */
+  margin-top: -70px;  /* negative margin to offset */
+  visibility: hidden;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 992px) {
+  /* Stack content vertically */
+ 
+  .row.align-items-center {
+    flex-direction: column-reverse;
+  }
+
+  /* Reduce veg icon size */
+  .veg-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .veg-icon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Reduce circle radius for mobile */
+  .veg-icon:nth-child(1)  { transform: rotate(0deg) translate(130px) rotate(-0deg); }
+  .veg-icon:nth-child(2)  { transform: rotate(30deg) translate(110px) rotate(-30deg); }
+  .veg-icon:nth-child(3)  { transform: rotate(60deg) translate(110px) rotate(-60deg); }
+  .veg-icon:nth-child(4)  { transform: rotate(90deg) translate(110px) rotate(-90deg); }
+  .veg-icon:nth-child(5)  { transform: rotate(120deg) translate(130px) rotate(-120deg); }
+  .veg-icon:nth-child(6)  { transform: rotate(150deg) translate(150px) rotate(-150deg); }
+  .veg-icon:nth-child(7)  { transform: rotate(180deg) translate(150px) rotate(-180deg); }
+  .veg-icon:nth-child(8)  { transform: rotate(210deg) translate(190px) rotate(-210deg); }
+  .veg-icon:nth-child(9)  { transform: rotate(240deg) translate(160px) rotate(-240deg); }
+  .veg-icon:nth-child(10) { transform: rotate(270deg) translate(160px) rotate(-270deg); }
+  .veg-icon:nth-child(11) { transform: rotate(300deg) translate(160px) rotate(-300deg); }
+  .veg-icon:nth-child(12) { transform: rotate(330deg) translate(154px) rotate(-330deg); }
+
+  /* Krishna image width */
+  .krishna-img {
+    max-width: 300px;
+  }
+  #home h1{
+    font-size: 22px;
+  }
+  #home p{
+    font-size: 15px !important;
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+  #home bottom{
+    font-size: 15px !important;
+    
+  }
+  .cta-btn {
+  background: #3F470C;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.cta-btn:hover {
+  background:#60B536;;
+  color: #fff;
+}
+@keyframes popUp {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+#about p{
+    font-size: 18px !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  
+  #products p{
+     font-size: 18px !important;
+  }
+#contact p:first-of-type{
+  font-size: 15px !important;
+}
+  .fa-2x {
+    font-size: 3em;
+}
+
+}
+@media (max-width: 992px) {
+  .flex-lg-row-reverse {
+    flex-direction: column !important;
+  }
+}
+
